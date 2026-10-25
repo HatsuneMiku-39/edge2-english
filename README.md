@@ -16,7 +16,7 @@ The official "English" [build](https://wikiwiki.jp/tkbsoft/edge2/%E3%83%99%E3%83
 
 ## Usage
 
-Run `Edge2.exe`. No installation is needed.
+Run `Edge2.exe`. No installation is needed.The program creates an "IniFiles" folder where its run.
 
 <br/>
 
