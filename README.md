@@ -2,20 +2,23 @@
 
 A fully English version of **EDGE2 (Enhanced Dot Graphics Editor 2)**, pixel art editor by Takabo Soft.
 
-The official "English" build (put link) still contains a lot of Japanese text. This build translates all of it.
+The official "English" [build](https://wikiwiki.jp/tkbsoft/edge2/%E3%83%99%E3%83%BC%E3%82%BF%E7%89%889)  still contains a lot of Japanese text. This build translates all of it.
 
+<br/>
 
 ## What's translated
 
-- **Status bar help and tooltips**: all ~1,200 command descriptions
-- **Messages**: all 879 error, warning and confirmation messages, history (undo) entries and file-type names
+- **Status bar help and tooltips**: all command descriptions
+- **Messages**: all error, warning and confirmation messages
 - **Menus and dialogs**: all remaining Japanese items, plus fixes for awkward or misspelled English (e.g. "Preivew", "Opcaity", "pixles", "Rotate Right 90-degere", "Look See Where Color Is Used")
-- **Built-in presets**: text styles, gradients and new-image presets (e.g. Default, Rainbow, Flame, "256 colors")
 
+<br/>
 
 ## Usage
 
 Run `Edge2.exe`. No installation is needed.
+
+<br/>
 
 ## Base version
 
